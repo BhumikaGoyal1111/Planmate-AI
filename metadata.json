@@ -1,0 +1,6 @@
+{
+  "name": "PlanMate AI",
+  "description": "Personal AI productivity assistant turning natural conversations into structured daily timetables and user-confirmed smart reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

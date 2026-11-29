@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="pmBg" x1="0" y1="0" x2="0" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#pmBg)" />
+  <rect x="116" y="132" width="280" height="260" rx="44" stroke="#FFFFFF" stroke-width="28" />
+  <line x1="116" y1="212" x2="396" y2="212" stroke="#FFFFFF" stroke-width="26" />
+  <line x1="184" y1="96" x2="184" y2="154" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" />
+  <line x1="328" y1="96" x2="328" y2="154" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" />
+  <path d="M196 298 L238 338 L322 254" stroke="#FFFFFF" stroke-width="30" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
